@@ -57,6 +57,14 @@
       <b>React</b>
     </td>
     <td align="center" width="90">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="50"/><br>
+      <b>Next.js</b>
+    </td>
+    <td align="center" width="90">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-original.svg" height="50"/><br>
+      <b>Angular</b>
+    </td>
+    <td align="center" width="90">
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="50"/><br>
       <b>Node.js</b>
     </td>
@@ -64,6 +72,8 @@
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="50"/><br>
       <b>PostgreSQL</b>
     </td>
+  </tr>
+  <tr>
     <td align="center" width="90">
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="50"/><br>
       <b>Docker</b>
@@ -71,6 +81,14 @@
     <td align="center" width="90">
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="50"/><br>
       <b>Git</b>
+    </td>
+    <td align="center" width="90">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jest/jest-plain.svg" height="50"/><br>
+      <b>Jest</b>
+    </td>
+    <td align="center" width="90">
+      <img src="https://cdn.simpleicons.org/playwright/2EAD33" height="50"/><br>
+      <b>Playwright</b>
     </td>
   </tr>
 </table>
