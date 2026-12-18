@@ -49,6 +49,10 @@
       <b>TypeScript</b>
     </td>
     <td align="center" width="90">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="50"/><br>
+      <b>JavaScript</b>
+    </td>
+    <td align="center" width="90">
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="50"/><br>
       <b>Python</b>
     </td>
@@ -60,15 +64,19 @@
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="50"/><br>
       <b>Next.js</b>
     </td>
+  </tr>
+  <tr>
     <td align="center" width="90">
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-original.svg" height="50"/><br>
       <b>Angular</b>
     </td>
-  </tr>
-  <tr>
     <td align="center" width="90">
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="50"/><br>
       <b>Node.js</b>
+    </td>
+    <td align="center" width="90">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" height="50"/><br>
+      <b>Tailwind CSS</b>
     </td>
     <td align="center" width="90">
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="50"/><br>
@@ -78,6 +86,8 @@
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="50"/><br>
       <b>MongoDB</b>
     </td>
+  </tr>
+  <tr>
     <td align="center" width="90">
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="50"/><br>
       <b>Docker</b>
@@ -86,15 +96,9 @@
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="50"/><br>
       <b>Git</b>
     </td>
-  </tr>
-  <tr>
-     <td align="center" width="90">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cypress/cypress-original.svg" height="50"/><br>
-      <b>Cypress</b>
-    </td>
     </td>
     <td align="center" width="90">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vercel/vercel-original.svg" height="50"/><br>
+      <img src="https://cdn.simpleicons.org/vercel/FFFFFF" height="50"/><br>
       <b>Vercel</b>
     </td>
     <td align="center" width="90">
@@ -102,7 +106,6 @@
       <b>Render</b>
     </td>
   </tr>
-</table>
 </table>
 <br><br>
 
