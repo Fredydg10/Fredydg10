@@ -87,21 +87,14 @@
       <b>Git</b>
     </td>
   </tr>
-    <tr>
-    <td align="center" width="90">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jest/jest-plain.svg" height="50"/><br>
-      <b>Jest</b>
+  <tr>
+     <td align="center" width="90">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cypress/cypress-original.svg" height="50"/><br>
+      <b>Cypress</b>
+    </td>
     </td>
     <td align="center" width="90">
-      <img src="https://cdn.simpleicons.org/playwright/2EAD33" height="50"/><br>
-      <b>Playwright</b>
-    </td>
-    <td align="center" width="90">
-      <img src="https://cdn.simpleicons.org/amazonwebservices/FF9900" height="50"/><br>
-      <b>AWS</b>
-    </td>
-    <td align="center" width="90">
-      <img src="https://cdn.simpleicons.org/vercel/FFFFFF" height="50"/><br>
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vercel/vercel-original.svg" height="50"/><br>
       <b>Vercel</b>
     </td>
     <td align="center" width="90">
@@ -109,6 +102,7 @@
       <b>Render</b>
     </td>
   </tr>
+</table>
 </table>
 <br><br>
 
