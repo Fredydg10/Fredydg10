@@ -86,10 +86,6 @@
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jest/jest-plain.svg" height="50"/><br>
       <b>Jest</b>
     </td>
-    <td align="center" width="90">
-      <img src="https://cdn.simpleicons.org/playwright/2EAD33" height="50"/><br>
-      <b>Playwright</b>
-    </td>
   </tr>
 </table>
 <br><br>
